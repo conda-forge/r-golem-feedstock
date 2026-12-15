@@ -3,7 +3,7 @@
 
 package:
   name: r-golem
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ceee20e347b952477ddfcbd4f0502ce89f51c91dacd336c7fffa69df3d5135ba
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
